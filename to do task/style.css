@@ -1,0 +1,40 @@
+body{
+    font-family:Arial;
+    background:#fff3cd;
+}
+.container{
+    width:500px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+input{
+    padding:10px;
+    margin:8px;
+}
+button{
+    padding:10px 20px;
+    cursor:pointer;
+    background:#2196f3;
+    color:white;
+    border:none;
+}
+ul{
+    list-style:none;
+    padding:0;
+}
+li{
+    background:#eee;
+    margin:10px 0;
+    padding:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.completed{
+    text-decoration:line-through;
+    color:green;
+    background:#dff6dd;
+}
